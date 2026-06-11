@@ -1,0 +1,17 @@
+.main {
+  min-height: 100vh;
+  background: #0D0D0D;
+  color: #E8E8E8;
+}
+
+.footer {
+  border-top: 1px solid #222;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #555;
+  line-height: 1.8;
+}
+.footer strong {
+  color: #8B0000;
+}
